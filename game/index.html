@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdant Crown — a botanical card duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" aria-label="Verdant Crown card game">
+  <div id="sky" aria-hidden="true"></div>
+
+  <!-- Title screen -->
+  <section id="title-screen" class="screen">
+    <div class="title-leaf" aria-hidden="true">&#10087;</div>
+    <h1>VERDANT<br>CROWN</h1>
+    <p class="tagline">A botanical card duel. Spend sunlight, play your hand,
+      and wilt your rival's crown from 30 petals to none.</p>
+    <div id="foe-row" role="group" aria-label="Choose your opponent"></div>
+    <button id="start-btn" class="big-btn">Begin the duel</button>
+    <p class="keys-hint">Mouse: click a card to play it &middot; Keys <b>1&ndash;5</b> play a card,
+      <b>Enter</b> ends your turn, <b>R</b> restarts</p>
+  </section>
+
+  <!-- Duel table -->
+  <section id="duel-screen" class="screen hidden">
+    <header id="foe-bar" class="combatant"></header>
+    <div id="foe-hand" class="hand foe-hand" aria-label="Opponent hand"></div>
+
+    <div id="table-mid">
+      <div id="log" aria-live="polite"></div>
+      <div id="banner" class="hidden"></div>
+    </div>
+
+    <div id="player-hand" class="hand player-hand" aria-label="Your hand"></div>
+    <footer id="player-bar" class="combatant"></footer>
+    <button id="end-turn-btn" class="big-btn">End turn &#9656;</button>
+  </section>
+
+  <!-- Win / loss screen -->
+  <section id="end-screen" class="screen hidden">
+    <div id="end-emblem" aria-hidden="true">&#10087;</div>
+    <h2 id="end-title">Victory</h2>
+    <p id="end-text"></p>
+    <div id="end-stats"></div>
+    <button id="again-btn" class="big-btn">Duel again</button>
+    <button id="menu-btn" class="ghost-btn">Choose another rival</button>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
